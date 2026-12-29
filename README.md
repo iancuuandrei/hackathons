@@ -30,7 +30,7 @@
 | **Cloudflight Coding Contest 2026** | **1st in Cluj · 7th Worldwide** | [**`ccc-colony-one`**](https://github.com/iancuuandrei/ccc-colony-one) — *Colony: One* Level 4 AI | `PyTorch` `ONNX` `MCTS` |
 | **NASA Space Apps 2026** | **2nd Locally · Global Nominee** | [**`ignis`**](https://github.com/iancuuandrei/ignis) — *IGNIS* ISS Combustion Workspace | `Rust` `React` `MCP` |
 | **Relate × Neo4j Hackathon 2026** | Submitted Build + Live App | [**`Shear`**](https://github.com/iancuuandrei/Shear) — Local-First Attack-Path Compiler | [**Live Demo**](https://iancuuandrei.github.io/Shear/) · `TypeScript` `WASM` `Neo4j` |
-| **PoliHack 2026** | Submitted Build + Live App | **LexAI** ([`polihack-backend`](https://github.com/iancuuandrei/polihack-backend) · [`lex-ai-frontend`](https://github.com/iancuuandrei/lex-ai-frontend)) | [**Live App**](https://lex-ai-frontend-five.vercel.app) · `Python` `pgvector` `React` |
+| **PoliHack 2026** | **3rd Place** | **LexAI** ([`polihack-backend`](https://github.com/iancuuandrei/polihack-backend) · [`lex-ai-frontend`](https://github.com/iancuuandrei/lex-ai-frontend)) | [**Live App**](https://lex-ai-frontend-five.vercel.app) · `Python` `pgvector` `React` |
 
 ---
 
@@ -55,6 +55,7 @@
 - **What we built:** *Shear* — zero-server attack-path compiler powered by Relate/Neo4j that computes every full-takeover path across Kubernetes and cloud IAM and finds the minimum-cost set of changes that close them, running locally from a single graph file via CLI, browser (WebAssembly), CI, and MCP.
 
 ### PoliHack 2026
+- **Result:** **3rd Place**
 - **Repositories:** [**`iancuuandrei/polihack-backend`**](https://github.com/iancuuandrei/polihack-backend) · [**`iancuuandrei/lex-ai-frontend`**](https://github.com/iancuuandrei/lex-ai-frontend) · **Live App:** [lex-ai-frontend-five.vercel.app](https://lex-ai-frontend-five.vercel.app)
 - **What we built:** *LexAI* — Romanian Legal Operating System with legislation ingestion into atomic legal units, PostgreSQL/`pgvector` retrieval, grounded RAG, citation verification, and a React + TypeScript web interface.
 
